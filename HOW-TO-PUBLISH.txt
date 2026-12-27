@@ -1,0 +1,13 @@
+Your invite is ready!
+
+To test: unzip and open index.html in Chrome.
+
+To put it online for free (Vercel):
+1. Go to vercel.com and sign up (Hobby plan is free).
+2. Add New → Project → upload this unzipped folder.
+3. Give it a name, click Deploy.
+4. Copy your .vercel.app link and share it on WhatsApp.
+
+Watch the free phone guide (48 sec): https://youtube.com/shorts/7hRwpmy5iG0
+
+Need help? Message us on Instagram: https://ig.me/m/aikathekedar.studio
